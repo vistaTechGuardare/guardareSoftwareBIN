@@ -1,0 +1,6 @@
+guardare-release 1
+kind: logcollector
+version: 2026.04.24
+filename: LogCollector_r2026.04.24.zip
+size: 31741688
+sha256: f411ea14be7b443b21c144cd219be47dc2bb84a814a315651b8f708578101610
